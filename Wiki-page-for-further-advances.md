@@ -4,7 +4,33 @@
 
 <br/>
 
-- 2026-05-dd: **another round of refactoring**: (POSIX) _pattern_ (regexpr) <==> _char_set_ (set/hash of characters/strings): target: move more program versions, if feasible and reasonable, (back) from _char_set_ to _pattern_; it succeeded nicely with GNU Smalltalk, and thus should be possible with many more languages: this refactering will definitely decrease the SLOC's of a number of program versions!!
+---
+
+2026-05-22...: **another round of refactoring**:
+
+(A) POSIX [:graph:] + POSIX [:alphanumerical:] at variable _pattern_ (for a regular expression) <==> variable _char_set_ (for a set/hash of characters/strings): 
+
+development target: move more program versions, if feasible and reasonable, (back) from _char_set_ to _pattern_. It succeeded nicely with GNU Smalltalk, and thus should be possible with many more languages: this refactering will definitely decrease the SLOC's of a number of program versions!!
+  - first question here should always be: is pattern matching simple enough in language xy? Can I stay within this language or would pattern matching with regular expression need external resources? (don't implement such a solution; stay "native")
+  - use Google AI to see, if a set of chars can be refactored into a regular expression (named _pattern_); have a look at the elegant Go solution
+  - if using regular expressions are not possible or feasible:
+    - for a set/hash of characters/strings, take the (old) Groovy or (old) Java or old Scala implementation as a role model which uses characters instead of codepoints throughout, here in Scala: 
+      - _var char_set = (('a' to 'z') ++ ('A' to 'Z') ++ ('0' to '9')).toSet_
+      - _ char_set = (('!' to '~')).toSet_
+  - so, if possible, check if characters can be used instead of codepoints, which are then transpiled into chars/single char strings
+
+(B) check for other potential improvements, mostly for saving source lines of code, at the first user dialog:
+  - can the elegant Java implementation of: _if (answer_str.matches("\\d+")) {..}_ be a role model to strictly check string _answer_str_ to only allow integer values? => try to save one if-then-else construct to reduce this section to two if-then-else constructs:
+    - if#1: is _answer_str_ strictly an int value? (check for only allowing decimal digits)
+    - if#2: if yes, is its value >= 8?
+
+(C) if done, make a page with all "official" languages with 4 columns:
+  - language name in alphabetical order
+  - regular expression with variable _pattern_ implemented: yes/no
+  - set/hash of characters/strings with variable _char_set_ implemented: yes/no
+  - comments like for example at set/hash solution: codepoints or characters ('!') used to define the allowed range of chars
+
+---          
 
 - 2026-05-21: [Smalltalk](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01a%20-%20object-oriented%20languages/Smalltalk#gnu-smalltalk)
 

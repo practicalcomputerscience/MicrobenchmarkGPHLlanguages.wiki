@@ -8,7 +8,7 @@
 
 ---
 
-#### 2026-05-22: another round of refactoring
+#### 2026-05-22...dd: another round of refactoring
 
 (A) POSIX [:graph:] + POSIX [:alphanumerical:] at variable _pattern_ (for a regular expression) <==> variable _char_set_ (for a set/hash of characters/strings): 
 

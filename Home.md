@@ -12,7 +12,7 @@
 
 (A) POSIX [:graph:] + POSIX [:alphanumerical:] at variable _pattern_ (for a regular expression) <==> variable _char_set_ (for a set/hash of characters/strings): 
 
-development target: move more program versions, if feasible and reasonable, (back) from _char_set_ to _pattern_. It succeeded nicely with GNU Smalltalk, and thus should be possible with many more languages: this refactering will definitely decrease the SLOC's of a number of program versions!!
+development target: move more program versions, if feasible and reasonable, (back) from _char_set_ to _pattern_. It succeeded nicely with GNU Smalltalk, and thus should be possible with many more languages: this refactering will definitely decrease the SLOC's of a number of program versions (like already done at AssemblyScript)!!
   - first question here should always be: is pattern matching simple enough in language xy? Can I stay within this language or would pattern matching with regular expression need external resources? (don't implement such a solution; stay "native")
   - use Google AI to see, if a set of chars can be refactored into a regular expression (named _pattern_); have a look at the elegant Go solution
   - if using regular expressions are not possible or feasible:

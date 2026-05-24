@@ -26,11 +26,7 @@ development target: move more program versions, if feasible and reasonable, (bac
     - if#1: is _answer_str_ strictly an int value? (check for only allowing decimal digits)
     - if#2: if yes, is its value >= 8?
 
-(C) if done, make a page with all "official" languages with 4 columns:
-  - language name in alphabetical order
-  - regular expression with variable _pattern_ implemented: yes/no
-  - set/hash of characters/strings with variable _char_set_ implemented: yes/no
-  - comments like for example at set/hash solution: codepoints or characters ('!') used to define the allowed range of chars
+(C) if done, update language in this list: [Pattern matching: (POSIX compliant) regular expressions or a set or hash of characters or single character strings, respectively?](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/55%20-%20pattern%20matching%3A%20regular%20expression%20or%20set%20of%20characters%3F#pattern-matching-posix-compliant-regular-expressions-or-a-set-or-hash-of-characters-or-single-character-strings-respectively)
 
 ---          
 

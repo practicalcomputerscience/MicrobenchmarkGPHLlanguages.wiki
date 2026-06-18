@@ -28,7 +28,9 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 (C) if done, update language in this list: [Pattern matching: (POSIX compliant) regular expressions or a set or hash of characters or single character strings, respectively?](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/55%20-%20pattern%20matching%3A%20regular%20expression%20or%20set%20of%20characters%3F#pattern-matching-posix-compliant-regular-expressions-or-a-set-or-hash-of-characters-or-single-character-strings-respectively)
 
----          
+---
+
+- 2026-06-18: [Pike](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Pike#pike)
 
 - 2026-05-21: [Smalltalk](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01a%20-%20object-oriented%20languages/Smalltalk#gnu-smalltalk)
 

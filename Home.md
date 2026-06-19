@@ -8,9 +8,9 @@
 
 ---
 
-#### 2026-05-22...dd: another round of refactoring
+- [x] 2026-05-22...2026-06-19: another round of refactoring
 
-(A) POSIX [:graph:] + POSIX [:alphanumerical:] at variable _pattern_ (for a regular expression) <==> variable _char_set_ (for a set/hash of characters/strings): 
+(A) POSIX [:graph:] + POSIX [:alphanumerical:] at variable _pattern_ (for a regular expression) if possible <==> variable _char_set_ (for a set/hash of characters/strings): 
 
 development target: move more program versions, if feasible and reasonable, (back) from _char_set_ to _pattern_. It succeeded nicely with GNU Smalltalk, and thus should be possible with many more languages: this refactering will definitely decrease the SLOC's of a number of program versions (like already done at AssemblyScript)!!
   - first question here should always be: is pattern matching simple enough in language xy? Can I stay within this language or would pattern matching with regular expression need external resources? (don't implement such a solution; stay "native")
@@ -22,7 +22,7 @@ development target: move more program versions, if feasible and reasonable, (bac
   - so, if possible, check if characters can be used instead of codepoints, which are then transpiled into chars/single char strings
 
 (B) check for other potential improvements, mostly for saving source lines of code, at the first user dialog:
-  - can the elegant Java implementation of: _if (answer_str.matches("\\d+")) {..}_ be a role model to strictly check string _answer_str_ to only allow integer values? => try to save one if-then-else construct to reduce this section to two if-then-else constructs:
+  - can the elegant Java implementation of: _if (answer_str.matches("\\d+")) {..}_ be a role model to strictly check string _answer_str_ to only allow strict integer values? => try to save one if-then-else construct to reduce this section to two if-then-else constructs:
     - if#1: is _answer_str_ strictly an int value? (check for only allowing decimal digits)
     - if#2: if yes, is its value >= 8?
 

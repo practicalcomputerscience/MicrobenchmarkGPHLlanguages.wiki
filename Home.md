@@ -117,7 +117,7 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-06-18: so far, I haven't touched yet these corners of programming languages:
+2026-06-21: so far, I haven't touched yet these corners of programming languages:
 
 - Curry: https://www.curry-lang.org/
 - SPARK: https://www.adacore.com/languages/spark

@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-06-21: [Tcl](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Tcl#tcl)
+
 ---
 
 - [x] 2026-05-22...2026-06-19: another round of refactoring
@@ -117,7 +119,7 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 2026-06-18: so far, I haven't touched yet these corners of programming languages:
 
-- TCL: https://www.tcl-lang.org
+- Curry: https://www.curry-lang.org/
 - SPARK: https://www.adacore.com/languages/spark
 - Dylan: https://opendylan.org/download/: _Dylan is a direct descendant of Scheme and CLOS (without the Lisp syntax).._ (CLOS = Common Lisp Object System)
 - Hy is a Lisp dialect that's embedded in Python: https://hylang.org/

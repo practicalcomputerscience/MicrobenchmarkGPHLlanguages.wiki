@@ -129,12 +129,12 @@ development target: move more program versions, if feasible and reasonable, (bac
 - **Stack-oriented programming languages**: https://en.wikipedia.org/wiki/Forth_(programming_language)
   - 2025: _Implementing Forth in Go and C_: https://eli.thegreenplace.net/2025/implementing-forth-in-go-and-c/
 - Haskell, a pure functional programming language
-- Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
 - Web programming:
   - PureScript, a **pure** functional programming language that transpiles to JavaScript: https://www.purescript.org/ --> do this after Haskell!
 - Pure Programming Language is a pure functional programming language:
   - https://github.com/agraef/pure-lang/wiki
   - https://agraef.github.io/pure-lang/ 
+- Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
 - **[Array-oriented languages](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages#array-oriented-languages)**; maybe:
   - (GNU Octave (https://octave.org/): 2025-11-01: I will skip this MATLAB clone (https://www.rath.org/matlab-is-a-terrible-programming-language.html), since I successfully implemented the microbenchmark program in [Wolfram Language](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages/Wolfram%20Language#wolfram-language), though I had to put that language onto my list of too slow languages, to my regret by the way.)
   - The Nial Language: https://www.nial-array-language.org/

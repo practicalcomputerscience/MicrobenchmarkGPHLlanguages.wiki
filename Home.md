@@ -8,7 +8,7 @@
 
 - 2026-06-24: "speed part" of microbenchmark program in [SPARK](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Ada#spark-for-deductive-formal-program-verification)
 
-- 2026-06-24: fixed a bad bug in the [SWI Prolog](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/blob/main/03%20-%20source%20code/04%20-%20logic%20programming/Prolog/random_bitstring_and_flexible_password_generator.P) program: at the 2nd char there's also now a check to not exceed the totally allowed length of the generated password
+- 2026-06-24: fixed a bad bug in the [SWI Prolog](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/blob/main/03%20-%20source%20code/04%20-%20logic%20programming/Prolog/random_bitstring_and_flexible_password_generator.P) program: at the 2nd char there's also now a check to not exceed the totally allowed length of the generated password; while that wasn't so bad, the old program version sometimes stopped with a _false._ result before terminating properly. I added some lectures from here at my Prolog page: https://cs.union.edu/~striegnk/learn-prolog-now/html/node29.html
 
 - 2026-06-23: [Curry](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/04%20-%20logic%20programming/Curry#curry)
 

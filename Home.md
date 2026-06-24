@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-06-23: [Curry](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/04%20-%20logic%20programming/Curry#curry)
+
 - 2026-06-21: [Tcl](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Tcl#tcl)
 
 ---
@@ -119,14 +121,14 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 2026-06-21: so far, I haven't touched yet these corners of programming languages:
 
-- Curry: https://www.curry-lang.org/
 - SPARK: https://www.adacore.com/languages/spark
 - Dylan: https://opendylan.org/download/: _Dylan is a direct descendant of Scheme and CLOS (without the Lisp syntax).._ (CLOS = Common Lisp Object System)
 - Hy is a Lisp dialect that's embedded in Python: https://hylang.org/
 - **Stack-oriented programming languages**: https://en.wikipedia.org/wiki/Forth_(programming_language)
   - 2025: _Implementing Forth in Go and C_: https://eli.thegreenplace.net/2025/implementing-forth-in-go-and-c/
 - Haskell, a pure functional programming language
-- web programming:
+- Lambda Prolog: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
+- Web programming:
   - PureScript, a **pure** functional programming language that transpiles to JavaScript: https://www.purescript.org/ --> do this after Haskell!
 - Pure Programming Language is a pure functional programming language:
   - https://github.com/agraef/pure-lang/wiki

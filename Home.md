@@ -119,7 +119,7 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-06-21: so far, I haven't touched yet these corners of programming languages:
+2026-06-24: so far, I haven't touched yet these corners of programming languages:
 
 - SPARK: https://www.adacore.com/languages/spark
 - Dylan: https://opendylan.org/download/: _Dylan is a direct descendant of Scheme and CLOS (without the Lisp syntax).._ (CLOS = Common Lisp Object System)
@@ -127,7 +127,7 @@ development target: move more program versions, if feasible and reasonable, (bac
 - **Stack-oriented programming languages**: https://en.wikipedia.org/wiki/Forth_(programming_language)
   - 2025: _Implementing Forth in Go and C_: https://eli.thegreenplace.net/2025/implementing-forth-in-go-and-c/
 - Haskell, a pure functional programming language
-- Lambda Prolog: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
+- Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
 - Web programming:
   - PureScript, a **pure** functional programming language that transpiles to JavaScript: https://www.purescript.org/ --> do this after Haskell!
 - Pure Programming Language is a pure functional programming language:

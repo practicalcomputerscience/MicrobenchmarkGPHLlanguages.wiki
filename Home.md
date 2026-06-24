@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-06-24: fixed a bad bug in the [SWI Prolog](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/blob/main/03%20-%20source%20code/04%20-%20logic%20programming/Prolog/random_bitstring_and_flexible_password_generator.P) program: at the 2nd char there's also now a check to not exceed the totally allowed length of the generated password
+
 - 2026-06-23: [Curry](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/04%20-%20logic%20programming/Curry#curry)
 
 - 2026-06-21: [Tcl](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Tcl#tcl)

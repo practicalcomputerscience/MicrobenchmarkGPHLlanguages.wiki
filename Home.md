@@ -6,7 +6,7 @@
 
 <br/>
 
-- 2026-06-+23: [Answer Set Programming (ASP)](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/edit/main/03%20-%20source%20code/04%20-%20logic%20programming/Answer%20Set%20Programming%20(ASP)/README.md#answer-set-programming-asp)
+- 2026-06-23: [Answer Set Programming (ASP)](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/edit/main/03%20-%20source%20code/04%20-%20logic%20programming/Answer%20Set%20Programming%20(ASP)/README.md#answer-set-programming-asp)
 
 - 2026-06-24: "speed part" of microbenchmark program in [SPARK](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Ada#spark-for-deductive-formal-program-verification)
 

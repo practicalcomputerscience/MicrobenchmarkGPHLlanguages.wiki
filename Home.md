@@ -127,9 +127,8 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-06-24: so far, I haven't touched yet these corners of programming languages:
+2026-06-30: so far, I haven't touched yet these corners of programming languages:
 
-- Dylan: https://opendylan.org/download/: _Dylan is a direct descendant of Scheme and CLOS (without the Lisp syntax).._ (CLOS = Common Lisp Object System)
 - Hy is a Lisp dialect that's embedded in Python: https://hylang.org/
 - **Stack-oriented programming languages**: https://en.wikipedia.org/wiki/Forth_(programming_language)
   - 2025: _Implementing Forth in Go and C_: https://eli.thegreenplace.net/2025/implementing-forth-in-go-and-c/

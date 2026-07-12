@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-07-13: [Modula-3](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Modula-3#modula-3)
+
 - 2026-07-12: [Modula-2](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/57e51c614d2ae0f8a9ba35acb7500114bb24dd36/03%20-%20source%20code/01%20-%20imperative%20languages/Modula-2#modula-2)
 
 - 2026-07-08: [Forth](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/06%20-%20stack-oriented%20languages/Forth#forth)

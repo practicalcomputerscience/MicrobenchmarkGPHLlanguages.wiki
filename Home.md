@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-07-23: [Free Pascal](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Free%20Pascal#free-pascal)
+
 - 2026-07-16: [Oberon](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Oberon#oberon)
 
 - 2026-07-13: [Modula-3](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Modula-3#modula-3)
@@ -161,15 +163,17 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 ## GUI (Graphical User Interface)
 
-One or two "non-web" GUI apps for random_streams_for_perf_stats for Linux:
+"Non-web" GUI apps for random_streams_for_perf_stats for Linux:
 
 [ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html
 
 [ ] binary compiled language: **Vala** with	GNOME-centric GTK	with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
 
+[ ] GUI idea for Object Free Pascal:  https://fpgui.sourceforge.net/ ??
+
 <br/>
 
-One or two "web-based" GUI app for random_streams_for_perf_stats for Linux:
+"Web-based" GUI app for random_streams_for_perf_stats for Linux:
 
 [ ] **Dart**
 

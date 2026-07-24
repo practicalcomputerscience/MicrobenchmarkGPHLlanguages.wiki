@@ -143,10 +143,8 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-07-01: so far, I haven't touched yet these corners of programming languages:
+2026-07-24: so far, I haven't touched yet these corners of programming languages:
 
-- **Stack-oriented programming languages**: https://en.wikipedia.org/wiki/Forth_(programming_language)
-  - 2025: _Implementing Forth in Go and C_: https://eli.thegreenplace.net/2025/implementing-forth-in-go-and-c/
 - Haskell, a pure functional programming language
 - Web programming:
   - PureScript, a **pure** functional programming language that transpiles to JavaScript: https://www.purescript.org/ --> do this after Haskell!

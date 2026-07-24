@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-07-24: [Awk](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Awk#awk)
+
 - 2026-07-23: [Free Pascal](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Free%20Pascal#free-pascal)
 
 - 2026-07-16: [Oberon](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Oberon#oberon)

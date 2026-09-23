@@ -145,9 +145,8 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-07-24: so far, I haven't touched yet these corners of programming languages:
+2026-07-29: so far, I haven't touched yet these corners of programming languages:
 
-- Haskell, a pure functional programming language
 - Web programming:
   - PureScript, a **pure** functional programming language that transpiles to JavaScript: https://www.purescript.org/ --> do this after Haskell!
 - Pure Programming Language is a pure functional programming language:

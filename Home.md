@@ -172,13 +172,11 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 [ ] binary compiled language: **Vala** with	GNOME-centric GTK	with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
 
-[ ] GUI idea for Object Free Pascal:  https://fpgui.sourceforge.net/ ??
-
 <br/>
 
 "Web-based" GUI app for random_streams_for_perf_stats for Linux:
 
-[ ] **Dart**
+[ ] **Dart** or PureScript??
 
 [ ] **ReScript** + React: https://rescript-lang.org/docs/react/introduction/
 

@@ -6,7 +6,7 @@
 
 <br/>
 
-- 2026-11-10: finished big page [Sources of a random seed](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/45%20-%20Sources%20of%20a%20random%20seed#sources-of-a-random-seed) for all language of my "official" language list so far. Doing this page led to improvements of the seeding mechanism in a couple of my own programs.
+- 2026-11-10: finished big page [Sources of a random seed](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/45%20-%20Sources%20of%20a%20random%20seed#sources-of-a-random-seed) for all language of my "official" language list so far. Doing this page led to improvements of the seeding mechanism in a couple of microbenchmark programs.
 
 - 2026-07-29: [Haskell](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/02%20-%20functional%20languages/Haskell#haskell)
 

@@ -168,9 +168,9 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 "Non-web" GUI apps for random_streams_for_perf_stats for Linux:
 
-[ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html
+[ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html, or Qt for Python? https://wiki.qt.io/Qt_for_Python
 
-[ ] binary compiled language: **Vala** with	GNOME-centric GTK	with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
+[ ] binary compiled language: **Vala** with GNOME-centric GTK with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
 
 <br/>
 

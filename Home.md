@@ -164,6 +164,18 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
+2026-12-04: Google AI: trying to refactor the too slow languages with an execution speed of over 1 seconds. The Koka solution was brought down from over 3 seconds of execution time to under 15 milliseconds by Google AI!! See at [Languages that were too slow](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/blob/main/30%20-%20languages%20that%20didn't%20make%20it%20to%20my%20list/README.md#languages-that-were-too-slow):
+- Miranda
+- Raku
+- Wolfram Language
+- wren
+
+Trying to get a [Pony](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/30%20-%20languages%20that%20didn't%20make%20it%20to%20my%20list#pony) solution with the help of Google AI, maybe based on the usual Groovy solution?
+
+--- 
+
+<br/>
+
 ## GUI (Graphical User Interface)
 
 "Non-web" GUI apps for random_streams_for_perf_stats for Linux:

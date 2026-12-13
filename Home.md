@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-12-13: [Goose](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Goose#goose)
+
 - 2026-12-03: [PureScript](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/05%20-%20web%20programming/05f%20-%20PureScript#purescript)
 
 - 2026-11-10: finished big page [Sources of a random seed](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/45%20-%20Sources%20of%20a%20random%20seed#sources-of-a-random-seed) for all language of my "official" language list so far. Doing this page led to improvements of the seeding mechanism in a couple of microbenchmark programs.

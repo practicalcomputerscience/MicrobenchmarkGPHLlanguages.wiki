@@ -155,14 +155,10 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-12-19: so far, I haven't touched yet these corners of programming languages:
+2026-12-19: so far, only these 2 languages are on my () to-do list:
 
-(Pure Programming Language is a pure functional programming language; not using it because of: [Pure: Obsolete and unmaintained](https://github.com/agraef/pure-lang/issues/43))
 - Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal? However, this project is idle since 2024, while [elpi](https://github.com/LPCIC/elpi) ("Embeddable Lambda Prolog Interpreter") is actively maintained: https://github.com/LPCIC/elpi/releases/tag/v4.1.3 I think I will start with this implementation first, and then see...
-- **[Array-oriented languages](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages#array-oriented-languages)**; maybe:
-  - (GNU Octave (https://octave.org/): 2025-11-01: I will skip this MATLAB clone (https://www.rath.org/matlab-is-a-terrible-programming-language.html), since I successfully implemented the microbenchmark program in [Wolfram Language](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages/Wolfram%20Language#wolfram-language), though I had to put that language onto my list of too slow languages, to my regret by the way.)
-  - The Nial Language: https://www.nial-array-language.org/
-  - **J** 
+- [Array-oriented languages](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages#array-oriented-languages): **J**, as a "soft" version of APL
 
 --- 
 
@@ -170,9 +166,11 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 ## GUI (Graphical User Interface)
 
-"Non-web" GUI apps for random_streams_for_perf_stats for Linux:
+for 2027Q1:
 
-[ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html, or Qt for Python? https://wiki.qt.io/Qt_for_Python
+"Non-web" GUI apps for program _random_bitstring_and_flexible_password_generator_ for Linux:
+
+[ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html
 
 [ ] binary compiled language: **Vala** with GNOME-centric GTK with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
 
@@ -180,9 +178,9 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 "Web-based" GUI app for random_streams_for_perf_stats for Linux:
 
-[ ] **Dart** or PureScript??
+[ ] PureScript
 
-[ ] **ReScript** + React: https://rescript-lang.org/docs/react/introduction/
+[ ] ReScript + React: https://rescript-lang.org/docs/react/introduction/
 
 <br/>
 

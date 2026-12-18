@@ -155,11 +155,9 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-12-03: so far, I haven't touched yet these corners of programming languages:
+2026-12-19: so far, I haven't touched yet these corners of programming languages:
 
-- Pure Programming Language is a pure functional programming language:
-  - https://github.com/agraef/pure-lang/wiki
-  - https://agraef.github.io/pure-lang/ 
+(- Pure Programming Language is a pure functional programming language; not using it because of [Pure: Obsolete and unmaintained](https://github.com/agraef/pure-lang/issues/43))
 - Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal?
 - **[Array-oriented languages](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages#array-oriented-languages)**; maybe:
   - (GNU Octave (https://octave.org/): 2025-11-01: I will skip this MATLAB clone (https://www.rath.org/matlab-is-a-terrible-programming-language.html), since I successfully implemented the microbenchmark program in [Wolfram Language](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages/Wolfram%20Language#wolfram-language), though I had to put that language onto my list of too slow languages, to my regret by the way.)

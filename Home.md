@@ -155,7 +155,7 @@ development target: move more program versions, if feasible and reasonable, (bac
 
 <br/>
 
-2026-12-19: so far, only these 2 languages are on my () to-do list:
+2026-12-19: so far, only these 2 languages are on my to-do list:
 
 - Lambda Prolog (λProlog), Teyjus implementation: a first test showed that backtracking is principally working; so, it should be usable as a general-purpose programming language: https://www.lix.polytechnique.fr/Labo/Dale.Miller/lProlog/ Open question: can I read user input into a string on the terminal? However, this project is idle since 2024, while [elpi](https://github.com/LPCIC/elpi) ("Embeddable Lambda Prolog Interpreter") is actively maintained: https://github.com/LPCIC/elpi/releases/tag/v4.1.3 I think I will start with this implementation first, and then see...
 - [Array-oriented languages](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/03%20-%20array-oriented%20languages#array-oriented-languages): **J**, as a "soft" version of APL

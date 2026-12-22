@@ -6,6 +6,8 @@
 
 <br/>
 
+- 2026-12-22: [Lambda Prolog (λProlog)](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/04%20-%20logic%20programming/Lambda%20Prolog#lambda-prolog-%CE%BBprolog), though a solution too slow (> 3 seconds execution time)
+
 - 2026-12-18: [Pony](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/01%20-%20imperative%20languages/Pony#pony)
 
 - 2026-12-14: [Koka](https://github.com/practicalcomputerscience/MicrobenchmarkGPHLlanguages/tree/main/03%20-%20source%20code/02%20-%20functional%20languages/Koka#koka)

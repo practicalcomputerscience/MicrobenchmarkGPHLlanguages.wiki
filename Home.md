@@ -173,7 +173,11 @@ for 2027Q1:
 
 [ ] **Tkinter** is Python's de facto standard GUI: https://docs.python.org/3/library/tkinter.html
 
+or instead: J + Qt as a "natural" combo?
+
 [ ] binary compiled language: **Vala** with GNOME-centric GTK with very low overhead; compiles to C (instead of the usual combo C++ + Qt): a "Hello, World!" app is already portable and working in a few Linux distros 
+
+
 
 <br/>
 
